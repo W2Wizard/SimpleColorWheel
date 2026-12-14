@@ -20,8 +20,7 @@
 			"LoadingPhase": "PreDefault",
 			"BlacklistPlatforms": [
 				"IOS",
-				"Android",
-				"Linux"
+				"Android"
 			]
 		}
 	]
